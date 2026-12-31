@@ -1,0 +1,27 @@
+{
+  "schema": "qualia.open-master-archive/v1",
+  "slug": "unimelb-old-quadrangle",
+  "org": "poiesis",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "master_10d": "dist/derivatives/unimelb-old-quadrangle-film-h5.10d",
+  "game_slim_10d": "dist/derivatives/unimelb-old-quadrangle-game-h4-slim.10d",
+  "cartoon_10d": "dist/derivatives/unimelb-old-quadrangle-cartoon.10d",
+  "resolution": 1024,
+  "ktx2_keys": [
+    "textures/ktx2/757751069e22dacde34d4b19db06ecab9c9e9050d87a3fb6a7b70e67c6e55997/rgba8.ktx2",
+    "textures/ktx2/f6abbc57efe3df5e8647481456949c13545cc85735a724332deb89417ec846f2/rgba8.ktx2",
+    "textures/ktx2/5872d6aadb6258c282fbef3b269f5d5405c08929fee35b59ce6e4de86c005bdd/rgba8.ktx2",
+    "textures/ktx2/223eb225e5f30ab4a638917b982cf8c8074f78ee95b48c2a2427b4f4f29715c3/rgba8.ktx2",
+    "textures/ktx2/df0927dee2b8909bd14ff96ad1faac8d8cb135b147cd05f6e03c3a1bca6756a9/rgba8.ktx2",
+    "textures/ktx2/332093b307d34177eac0cb174fd0857e64de48bda86f9e6a4c845aa3c1cd14e9/rgba8.ktx2"
+  ],
+  "qar_backup_dir": "urn:qar-backup:sota11/unimelb-old-quadrangle",
+  "png_textures": [
+    "dist/textures/757751069e22dacde34d4b19db06ecab9c9e9050d87a3fb6a7b70e67c6e55997.png",
+    "dist/textures/f6abbc57efe3df5e8647481456949c13545cc85735a724332deb89417ec846f2.png",
+    "dist/textures/5872d6aadb6258c282fbef3b269f5d5405c08929fee35b59ce6e4de86c005bdd.png",
+    "dist/textures/223eb225e5f30ab4a638917b982cf8c8074f78ee95b48c2a2427b4f4f29715c3.png",
+    "dist/textures/df0927dee2b8909bd14ff96ad1faac8d8cb135b147cd05f6e03c3a1bca6756a9.png",
+    "dist/textures/332093b307d34177eac0cb174fd0857e64de48bda86f9e6a4c845aa3c1cd14e9.png"
+  ]
+}

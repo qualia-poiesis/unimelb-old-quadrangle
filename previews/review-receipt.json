@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 376192,
-    "path": "\\\\?\\C:\\github\\poiesis\\unimelb-old-quadrangle\\dist\\unimelb-old-quadrangle.10d",
+    "path": "\\/?/<workspace>/poiesis/unimelb-old-quadrangle/dist/unimelb-old-quadrangle.10d",
     "sha256": "f9e59f130342a780409b5fe4c428e87d14f44c2daea4d8fc7080fd2f1e3ccfde"
   },
   "textures": {
