@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1070976,
-    "path": "\\\\?\\C:\\github\\poiesis\\unimelb-old-quadrangle\\dist\\unimelb-old-quadrangle.10d",
+    "path": "unimelb-old-quadrangle/dist/unimelb-old-quadrangle.10d",
     "sha256": "b0025fb3b1388bc41a17e55c53939b93cc22c3a42c0e8e029708d6cee3fd144d"
   },
   "textures": {
     "asset_key": "outputs/unimelb-old-quadrangle.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\unimelb-old-quadrangle\\dist\\unimelb-old-quadrangle.hmc",
+    "hmc_path": "unimelb-old-quadrangle/dist/unimelb-old-quadrangle.hmc",
     "hmc_sha256": "ce5e88b74b7cff446863812501fd26c6924b1fa675854749c7f4cbbd63f16922",
     "requested": 0,
     "resident": 0
